@@ -1,0 +1,58 @@
+[project]
+name = "enterprise-rag"
+version = "0.1.0"
+description = "Permission-aware, cited, enterprise RAG assistant for internal policy questions."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic-settings>=2.4",
+    "psycopg[binary,pool]>=3.2",
+    "redis>=5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "httpx>=0.27",
+    "ruff>=0.6",
+    "pre-commit>=3.8",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+# ---------- Ruff: linter + formatter ----------
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+    "E", "W",  # pycodestyle
+    "F",       # pyflakes (unused imports, undefined names)
+    "I",       # import sorting
+    "B",       # bugbear (likely bugs)
+    "UP",      # pyupgrade (modern syntax)
+    "S",       # bandit (security checks)
+    "SIM",     # simplifications
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106"]  # asserts and fake test passwords are fine in tests
+
+# ---------- Pytest ----------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "unit: fast tests, no external services",
+    "integration: need Postgres/Redis running",
+    "security: permission/leak/guardrail tests (BR-8)",
+]
