@@ -1,0 +1,115 @@
+# CI gate: runs on every push to main and every pull request.
+# Re-runs the pre-commit checks (they can be skipped locally with --no-verify)
+# and the full test suite against real Postgres+pgvector and Redis.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Least privilege: the workflow can read the repo, nothing else.
+permissions:
+  contents: read
+
+# A newer push to the same branch cancels the older, now-outdated run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  lint:
+    name: Lint + secret scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # full history, so gitleaks scans every past commit
+
+      # The pre-commit gitleaks hook only scans *staged* changes (none in CI),
+      # so CI runs a full-history scan with the same pinned gitleaks version.
+      - name: Gitleaks (full history)
+        run: >
+          docker run --rm -v "${{ github.workspace }}:/repo"
+          ghcr.io/gitleaks/gitleaks:v8.30.0
+          git /repo --redact --verbose
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Cache pre-commit environments
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pre-commit
+          key: pre-commit-${{ hashFiles('.pre-commit-config.yaml') }}
+
+      - name: Pre-commit hooks (ruff, hygiene)
+        env:
+          SKIP: gitleaks  # already done above, over the full history
+        run: |
+          pip install pre-commit
+          pre-commit run --all-files --show-diff-on-failure
+
+  test:
+    name: Tests (unit, security, integration)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    # Mini docker-compose that GitHub runs next to the job.
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: ragdb
+          POSTGRES_USER: rag
+          POSTGRES_PASSWORD: ci-only-not-a-secret
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U rag -d ragdb"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+
+    # Settings for app/core/config.py (no .env file exists in CI).
+    env:
+      APP_ENV: test
+      AUTH_MODE: mock
+      POSTGRES_HOST: 127.0.0.1
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: ragdb
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: ci-only-not-a-secret
+      REDIS_URL: redis://127.0.0.1:6379/0
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install
+        run: pip install -e ".[dev]"
+
+      # Service containers can't mount db/init, so apply it here instead.
+      - name: Apply DB init scripts (pgvector extension)
+        env:
+          PGPASSWORD: ci-only-not-a-secret
+        run: |
+          for f in db/init/*.sql; do
+            psql -h 127.0.0.1 -U rag -d ragdb -v ON_ERROR_STOP=1 -f "$f"
+          done
+
+      - name: Pytest
+        run: pytest -v
