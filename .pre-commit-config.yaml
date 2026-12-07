@@ -1,0 +1,32 @@
+# Local commit gate. CI re-runs the same hooks (they can be skipped locally with --no-verify).
+# Versions are pinned for reproducible results (supply chain, see docs/10-threatmodel.md).
+# Update deliberately with: pre-commit autoupdate
+
+repos:
+  # --- Secrets: the most important gate for a public repo ---
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.0
+    hooks:
+      - id: gitleaks
+
+  # --- Python lint (incl. Bandit security rules) + format; config in pyproject.toml ---
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format
+
+  # --- General hygiene ---
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: detect-private-key
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
