@@ -8,6 +8,16 @@ from app.core.config import Settings
 pytestmark = pytest.mark.security
 
 
+@pytest.fixture(autouse=True)
+def _clean_env(monkeypatch):
+    """Isolate from the machine's environment (e.g. CI sets AUTH_MODE=mock).
+
+    `_env_file=None` only skips the .env file; real env vars still apply.
+    """
+    for name in Settings.model_fields:
+        monkeypatch.delenv(name.upper(), raising=False)
+
+
 @pytest.mark.parametrize("env", ["staging", "prod"])
 def test_mock_auth_refused_outside_dev(env):
     with pytest.raises(ValidationError):
