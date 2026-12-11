@@ -1,0 +1,42 @@
+# Corpus definition: which source, which exact version, which pages.
+# Traces: FR-ING-1 (approved sources only), FR-ING-5 (metadata), FR-ING-7 (content hash).
+# Changing anything here changes the corpus -> re-run eval and record new numbers.
+
+[handbook]
+source_id = "gitlab-handbook"
+repo_url = "https://gitlab.com/gitlab-com/content-sites/handbook.git"
+# Pinned commit (reproducibility). Update deliberately, never "latest".
+commit = "e6f67e12b0606f0d29e8e7aefc99db4180066a3b"
+content_dir = "content/handbook"
+site_base_url = "https://handbook.gitlab.com/handbook/"
+license = "CC BY-SA 4.0"
+attribution = "GitLab Handbook, (c) GitLab Inc., https://handbook.gitlab.com"
+
+# Top-level handbook folder -> owning department.
+# Folders not listed here are "unassigned" and never selected
+# (in Phase 3 the ACL tagger maps departments to roles; unassigned = default deny).
+[handbook.departments]
+hr = ["people-group", "people-policies", "total-rewards", "hiring", "labor-and-employment-notices"]
+finance = ["finance"]
+security = ["security"]
+engineering = ["engineering"]
+it = ["it", "business-technology", "tools-and-tips"]
+legal = ["legal"]
+general = ["company", "communication"]
+
+[dev_subset]
+manifest_path = "data/manifests/handbook_dev_subset.json"
+seed = "phase1-dev-subset-v1"   # change only to deliberately pick a different subset
+min_bytes = 1500                # skip stub pages
+max_bytes = 100000              # skip giant pages (dev speed)
+include_index_pages = false     # _index.md pages are mostly navigation
+
+# Pages per department (sum = subset size, 200).
+[dev_subset.quotas]
+hr = 50
+finance = 30
+security = 35
+engineering = 35
+it = 20
+legal = 15
+general = 15

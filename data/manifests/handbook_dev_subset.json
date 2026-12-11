@@ -1,0 +1,1826 @@
+{
+  "manifest_version": 1,
+  "source_id": "gitlab-handbook",
+  "repo_url": "https://gitlab.com/gitlab-com/content-sites/handbook.git",
+  "commit": "e6f67e12b0606f0d29e8e7aefc99db4180066a3b",
+  "license": "CC BY-SA 4.0",
+  "attribution": "GitLab Handbook, (c) GitLab Inc., https://handbook.gitlab.com",
+  "selection": {
+    "seed": "phase1-dev-subset-v1",
+    "min_bytes": 1500,
+    "max_bytes": 100000,
+    "include_index_pages": false,
+    "quotas": {
+      "hr": 50,
+      "finance": 30,
+      "security": 35,
+      "engineering": 35,
+      "it": 20,
+      "legal": 15,
+      "general": 15
+    }
+  },
+  "document_count": 200,
+  "documents": [
+    {
+      "doc_id": "business-technology/entapps-documentation/policies/gitlab-business-continuity-plan",
+      "source_path": "content/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/",
+      "title": "Business Continuity Plan",
+      "department": "it",
+      "size_bytes": 13095,
+      "sha256": "da862aadbd66436d5255c5f0ec33f00b55a0647264bbe9f6b368582994d6649c"
+    },
+    {
+      "doc_id": "business-technology/enterprise-applications/entapps-crm/finsys-access-requests",
+      "source_path": "content/handbook/business-technology/enterprise-applications/entapps-crm/finsys-access-requests.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/enterprise-applications/entapps-crm/finsys-access-requests/",
+      "title": "Finance Systems Access Requests",
+      "department": "it",
+      "size_bytes": 6575,
+      "sha256": "043c83a480c5c6249f6cb927a3baa4f5fb81ef64123bb118ecc8488a8335dc15"
+    },
+    {
+      "doc_id": "business-technology/enterprise-applications/entapps-crm/quote-to-cash/entity-relationship-diagrams",
+      "source_path": "content/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/entity-relationship-diagrams.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/entity-relationship-diagrams/",
+      "title": "Quote to Cash Entity Relationship Diagrams",
+      "department": "it",
+      "size_bytes": 42205,
+      "sha256": "c75316ae15a32050dea1ea4b3e20852d211f7ad2aa06f80454d1f96bce69e9fb"
+    },
+    {
+      "doc_id": "business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/index",
+      "source_path": "content/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/index.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/index/",
+      "title": "Troubleshooting: True Ups, Licenses + EULAs",
+      "department": "it",
+      "size_bytes": 24043,
+      "sha256": "f69487a0b39381d7e67799d22ad84536652861a44841d400e7942d3abf5149ab"
+    },
+    {
+      "doc_id": "business-technology/enterprise-applications/guides/salesforce-mobile",
+      "source_path": "content/handbook/business-technology/enterprise-applications/guides/salesforce-mobile.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/enterprise-applications/guides/salesforce-mobile/",
+      "title": "Salesforce Mobile App Users Guide",
+      "department": "it",
+      "size_bytes": 6292,
+      "sha256": "6fbc4218a8d097a70a39c398b5104ff9b2a6e7e11ada43009e35a6ec1eee6eef"
+    },
+    {
+      "doc_id": "business-technology/enterprise-applications/guides/zuora-collect",
+      "source_path": "content/handbook/business-technology/enterprise-applications/guides/zuora-collect.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/enterprise-applications/guides/zuora-collect/",
+      "title": "Zuora Collect module",
+      "department": "it",
+      "size_bytes": 25160,
+      "sha256": "c537db6e9cb017dca2919b5b25ae2ee4761076b81174526742eb893440167f11"
+    },
+    {
+      "doc_id": "business-technology/readmes/awillis-browne",
+      "source_path": "content/handbook/business-technology/readmes/awillis-browne.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/readmes/awillis-browne/",
+      "title": "Arif Willis-Browne's README",
+      "department": "it",
+      "size_bytes": 1595,
+      "sha256": "a1f750d959b0b7fe2852f8f8d0594a9cd1a796c727edab21dbf59fbef9186b40"
+    },
+    {
+      "doc_id": "business-technology/readmes/derek.isla",
+      "source_path": "content/handbook/business-technology/readmes/derek.isla.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/readmes/derek.isla/",
+      "title": "Derek Isla's README",
+      "department": "it",
+      "size_bytes": 3946,
+      "sha256": "3c00f9374993144b7746df2d1c87cf6ad7f5ebf3ef176a71e740cee3f813958a"
+    },
+    {
+      "doc_id": "business-technology/readmes/louis-dwan",
+      "source_path": "content/handbook/business-technology/readmes/louis-dwan.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/readmes/louis-dwan/",
+      "title": "Louis Dwans README",
+      "department": "it",
+      "size_bytes": 2135,
+      "sha256": "71d2c34f9052a74a8980197672bf7bef521e03cd93fb36cf75751837c2752fd9"
+    },
+    {
+      "doc_id": "business-technology/readmes/rick-pollak",
+      "source_path": "content/handbook/business-technology/readmes/rick-pollak.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/readmes/rick-pollak/",
+      "title": "Rick Pollak's README",
+      "department": "it",
+      "size_bytes": 2298,
+      "sha256": "e7b7b196576284f8c8406e1b0b12ae475041d2c0dad12c2e20753a9d77ef1a26"
+    },
+    {
+      "doc_id": "business-technology/readmes/sarah.pang",
+      "source_path": "content/handbook/business-technology/readmes/sarah.pang.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/readmes/sarah.pang/",
+      "title": "Sarah Pang's README",
+      "department": "it",
+      "size_bytes": 3134,
+      "sha256": "447ed8e56fc820bf927bce281369724aff17a2208f3705bc8d318d3011f7512b"
+    },
+    {
+      "doc_id": "business-technology/tech-stack-guide/index",
+      "source_path": "content/handbook/business-technology/tech-stack-guide/index.md",
+      "url": "https://handbook.gitlab.com/handbook/business-technology/tech-stack-guide/index/",
+      "title": "Tech Stack Guide Reference",
+      "department": "it",
+      "size_bytes": 9935,
+      "sha256": "98244215fe3265fd940d11da02a768ee0b3d48b405cc12c1835908b404c75afe"
+    },
+    {
+      "doc_id": "company/culture/all-remote/building-culture",
+      "source_path": "content/handbook/company/culture/all-remote/building-culture.md",
+      "url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/building-culture/",
+      "title": "Building and reinforcing a sustainable remote work culture",
+      "department": "general",
+      "size_bytes": 27131,
+      "sha256": "356791acad5b8f822a8ce2aa8e5f334c4cda778c6b7081c0cb20dc33d888cd25"
+    },
+    {
+      "doc_id": "company/culture/inclusion/neurodiversity-and-neuroinclusion/neurodiversity-resources",
+      "source_path": "content/handbook/company/culture/inclusion/neurodiversity-and-neuroinclusion/neurodiversity-resources.md",
+      "url": "https://handbook.gitlab.com/handbook/company/culture/inclusion/neurodiversity-and-neuroinclusion/neurodiversity-resources/",
+      "title": "Support, Accommodations & Resources",
+      "department": "general",
+      "size_bytes": 9495,
+      "sha256": "ac75940010de1e582f4e09880358213031d77ee70a26ff941b064b1af7831cf4"
+    },
+    {
+      "doc_id": "company/culture/inclusion/tmrg-tmag/tmrg-caregivers",
+      "source_path": "content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers.md",
+      "url": "https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers/",
+      "title": "TMRG - Caregivers",
+      "department": "general",
+      "size_bytes": 3569,
+      "sha256": "03f5af8e56b251914506645dced7c4aec33c0f9241a06c6805ea628d3d992e05"
+    },
+    {
+      "doc_id": "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/agile-career",
+      "source_path": "content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/agile-career.md",
+      "url": "https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/agile-career/",
+      "title": "Activate your Agile Career",
+      "department": "general",
+      "size_bytes": 6972,
+      "sha256": "2c1c3ab384a5b00bb0551040a65a46b843254c28cc31b99a1876f664d7013692"
+    },
+    {
+      "doc_id": "company/faq-gitlab-licensing-technology-to-independent-chinese-company",
+      "source_path": "content/handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company.md",
+      "url": "https://handbook.gitlab.com/handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company/",
+      "title": "GitLab licensing technology to independent Chinese company FAQ",
+      "department": "general",
+      "size_bytes": 7147,
+      "sha256": "d5c8470dc8a4688219d578b8c528671f502fa2afa10d1c13cb57bebcdafd1659"
+    },
+    {
+      "doc_id": "company/stewardship",
+      "source_path": "content/handbook/company/stewardship.md",
+      "url": "https://handbook.gitlab.com/handbook/company/stewardship/",
+      "title": "Our stewardship of GitLab",
+      "department": "general",
+      "size_bytes": 16699,
+      "sha256": "2766a4c17e36a00f1999b8f66d572b3b87544a29c6669a47d8153b24398e5af7"
+    },
+    {
+      "doc_id": "company/working-groups/account-escalation-process",
+      "source_path": "content/handbook/company/working-groups/account-escalation-process.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/account-escalation-process/",
+      "title": "Account Escalation Process",
+      "department": "general",
+      "size_bytes": 4008,
+      "sha256": "2d76c558e0ac365618f76ea992f0fdad069f0bdc63e149ee0186421d1f7f2bdd"
+    },
+    {
+      "doc_id": "company/working-groups/administration",
+      "source_path": "content/handbook/company/working-groups/administration.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/administration/",
+      "title": "GitLab Administration Working Group",
+      "department": "general",
+      "size_bytes": 4863,
+      "sha256": "bf2880df4e10f20779dd5537c623505048db6b2a250cac14a2a08e7453555292"
+    },
+    {
+      "doc_id": "company/working-groups/bounded-contexts",
+      "source_path": "content/handbook/company/working-groups/bounded-contexts.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/bounded-contexts/",
+      "title": "Bounded Contexts Working Group",
+      "department": "general",
+      "size_bytes": 10309,
+      "sha256": "efa957b2c54fee71f569067d84b239a5b54a7bae8ac1a50b6fd3ed5a888580aa"
+    },
+    {
+      "doc_id": "company/working-groups/event-stream",
+      "source_path": "content/handbook/company/working-groups/event-stream.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/event-stream/",
+      "title": "Event Stream Working Group",
+      "department": "general",
+      "size_bytes": 5050,
+      "sha256": "fcd756d6ea2fba33fe6cbd3eaa10d815ec203dbfc11dbe6985bb376b2994930d"
+    },
+    {
+      "doc_id": "company/working-groups/gitlab-ui",
+      "source_path": "content/handbook/company/working-groups/gitlab-ui.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/gitlab-ui/",
+      "title": "gitlab-ui (CSS and Reusable Components)",
+      "department": "general",
+      "size_bytes": 3235,
+      "sha256": "972ab6bee9fa2f89f8bd0d3afde1ba43cb73cd06c653fb9ab98d6654436778dd"
+    },
+    {
+      "doc_id": "company/working-groups/log-aggregation",
+      "source_path": "content/handbook/company/working-groups/log-aggregation.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/log-aggregation/",
+      "title": "Log Aggregation Working Group",
+      "department": "general",
+      "size_bytes": 3091,
+      "sha256": "68f93c52822f73af648b19b43e2526939b29e109c120aac5af0f705cbde5c291"
+    },
+    {
+      "doc_id": "company/working-groups/merge-request-report-widgets",
+      "source_path": "content/handbook/company/working-groups/merge-request-report-widgets.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/merge-request-report-widgets/",
+      "title": "Merge Request Report Widgets Working Group",
+      "department": "general",
+      "size_bytes": 8106,
+      "sha256": "2632b0da1f571119b7e03e65d0091a8972f3720c9d793ec5ba41d41d72892d53"
+    },
+    {
+      "doc_id": "company/working-groups/product-analytics-gtm",
+      "source_path": "content/handbook/company/working-groups/product-analytics-gtm.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/product-analytics-gtm/",
+      "title": "GTM Product Usage Data",
+      "department": "general",
+      "size_bytes": 6944,
+      "sha256": "9f73da9b85d6403d93cb34fb9af6769720d44b33b91867f4ff8b9844f1fd0411"
+    },
+    {
+      "doc_id": "company/working-groups/tiering",
+      "source_path": "content/handbook/company/working-groups/tiering.md",
+      "url": "https://handbook.gitlab.com/handbook/company/working-groups/tiering/",
+      "title": "Tiering Working Group",
+      "department": "general",
+      "size_bytes": 2119,
+      "sha256": "708d32f14597802d047230a22f0ae9f5e9238d19b03284f461071e9b2129a01e"
+    },
+    {
+      "doc_id": "engineering/ai/duo-chat/technical-strategy",
+      "source_path": "content/handbook/engineering/ai/duo-chat/technical-strategy.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/ai/duo-chat/technical-strategy/",
+      "title": "Duo Chat's Technical Strategy -",
+      "department": "engineering",
+      "size_bytes": 12732,
+      "sha256": "36b1c8bbebaff037ed2b423bdc8df31799679ab064fa326647347a85a4e5cdab"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/artifact_registry/decisions/006_technology_stack",
+      "source_path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/006_technology_stack.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/artifact_registry/decisions/006_technology_stack/",
+      "title": "Artifact Registry ADR 006: Technology Stack",
+      "department": "engineering",
+      "size_bytes": 12124,
+      "sha256": "87601821cdcc103cad5c4e018f3acc7bd5ec50b5cf6c3c3fa6601f8875148df1"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/cells/decisions/003_num_gke_clusters_per_cell",
+      "source_path": "content/handbook/engineering/architecture/design-documents/cells/decisions/003_num_gke_clusters_per_cell.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/decisions/003_num_gke_clusters_per_cell/",
+      "title": "Cells ADR 003: One GKE Cluster per Cell",
+      "department": "engineering",
+      "size_bytes": 2085,
+      "sha256": "608d7df732957457693c4d34e8f98efac483cfdf18e14494d368992c650f4e7f"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/cells/decisions/014_clusterwide_syncing_in_cells_1_0",
+      "source_path": "content/handbook/engineering/architecture/design-documents/cells/decisions/014_clusterwide_syncing_in_cells_1_0.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/decisions/014_clusterwide_syncing_in_cells_1_0/",
+      "title": "Cells ADR 014: No clusterwide syncing for Protocells",
+      "department": "engineering",
+      "size_bytes": 21763,
+      "sha256": "a8e15efa10464c57e27d93726f930729f2bffe12339417ddcf843808b8e5f15c"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/cells/impacted_features/user-profile",
+      "source_path": "content/handbook/engineering/architecture/design-documents/cells/impacted_features/user-profile.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/impacted_features/user-profile/",
+      "title": "Cells: User Profile",
+      "department": "engineering",
+      "size_bytes": 3013,
+      "sha256": "9f95b2ad7a81c046eeeb7b23fb35a3a4121411e5de6ed84f936afde1292e3024"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/cells/infrastructure/feature_flags",
+      "source_path": "content/handbook/engineering/architecture/design-documents/cells/infrastructure/feature_flags.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/infrastructure/feature_flags/",
+      "title": "Setting feature flags in Cells",
+      "department": "engineering",
+      "size_bytes": 16495,
+      "sha256": "deeed6d173559cc93267b35b5e79bae9edc5134065a75d3fe1d94aace8c3125b"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/ci_builds_runner_fleet_metrics/ci_insights",
+      "source_path": "content/handbook/engineering/architecture/design-documents/ci_builds_runner_fleet_metrics/ci_insights.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/ci_builds_runner_fleet_metrics/ci_insights/",
+      "title": "CI Insights",
+      "department": "engineering",
+      "size_bytes": 10289,
+      "sha256": "6f4e5d3d67ee09a92974208f200da2b0934a83a4b8c70894a273ba715e864cb3"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/ci_data_decay/pipeline_partitioning",
+      "source_path": "content/handbook/engineering/architecture/design-documents/ci_data_decay/pipeline_partitioning.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/ci_data_decay/pipeline_partitioning/",
+      "title": "Pipeline data partitioning design",
+      "department": "engineering",
+      "size_bytes": 43381,
+      "sha256": "cce26449a8c63048777150dd8c04908ab67afe6fa06599e8a4a516acf358c657"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/duo_workflow/decisions/013_multi_surface_sessions",
+      "source_path": "content/handbook/engineering/architecture/design-documents/duo_workflow/decisions/013_multi_surface_sessions.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/duo_workflow/decisions/013_multi_surface_sessions/",
+      "title": "Duo Agent Platform ADR 013: Multi surface DAP sessions",
+      "department": "engineering",
+      "size_bytes": 73292,
+      "sha256": "dc2124d1721e3f765a4442ac48a62c791a9e72b45feb2dc08eceb34a24d9bfda"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/gitlab_steps/step-definition",
+      "source_path": "content/handbook/engineering/architecture/design-documents/gitlab_steps/step-definition.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/gitlab_steps/step-definition/",
+      "title": "The Step Definition for GitLab Steps",
+      "department": "engineering",
+      "size_bytes": 13832,
+      "sha256": "c7d1c6de4d4a7d02229957a4c94cc95c1394c9ddcdd005dec08db7293efb07e7"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/gitlab_steps/steps-syntactic-sugar",
+      "source_path": "content/handbook/engineering/architecture/design-documents/gitlab_steps/steps-syntactic-sugar.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/gitlab_steps/steps-syntactic-sugar/",
+      "title": "The Syntactic Sugar extensions to the Step Definition",
+      "department": "engineering",
+      "size_bytes": 1927,
+      "sha256": "edb3ed45c4b54ba0e8566076f89874eed1d00a2b7bc769daddb5d0d576af40b2"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/gitlab_workload_identity_federation/decisions/002_merge_glgo_into_iam_service",
+      "source_path": "content/handbook/engineering/architecture/design-documents/gitlab_workload_identity_federation/decisions/002_merge_glgo_into_iam_service.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/gitlab_workload_identity_federation/decisions/002_merge_glgo_into_iam_service/",
+      "title": "GitLab WLIF: STS-002 Merge GLGO into IAM Service",
+      "department": "engineering",
+      "size_bytes": 2068,
+      "sha256": "17dabd50b83aa63cc35c2f06f498174008fdc821d16af065d742c1fbfd29bab4"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/010_swap_in_toolset_and_tools_components",
+      "source_path": "content/handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/010_swap_in_toolset_and_tools_components.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/010_swap_in_toolset_and_tools_components/",
+      "title": "MCP server SSoT for DAP tools ADR 010: DWS swaps tools in `toolset:` and `tools:` components",
+      "department": "engineering",
+      "size_bytes": 3279,
+      "sha256": "05f8598650820f84d4309ddd8475a872e654a5d5fd6a3eb1ed02a10f3447308b"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/mfe_platform/decisions/011_internationalization",
+      "source_path": "content/handbook/engineering/architecture/design-documents/mfe_platform/decisions/011_internationalization.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/mfe_platform/decisions/011_internationalization/",
+      "title": "MFE Platform ADR 011: Internationalization",
+      "department": "engineering",
+      "size_bytes": 28341,
+      "sha256": "03666c9d22042f02091086910a322c9c96a751449972bd022dc339dd5c00de7e"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/omnibus_adjacent_kubernetes/decisions/002_oak_testing_and_integration_ownership",
+      "source_path": "content/handbook/engineering/architecture/design-documents/omnibus_adjacent_kubernetes/decisions/002_oak_testing_and_integration_ownership.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/omnibus_adjacent_kubernetes/decisions/002_oak_testing_and_integration_ownership/",
+      "title": "OAK Testing and Integration Ownership",
+      "department": "engineering",
+      "size_bytes": 3656,
+      "sha256": "b139aa80a52b892e29cae4437e08f3528c823e15277e9da07916a7588faed3da"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/organization/contexts",
+      "source_path": "content/handbook/engineering/architecture/design-documents/organization/contexts.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/organization/contexts/",
+      "title": "Request Context",
+      "department": "engineering",
+      "size_bytes": 5026,
+      "sha256": "e079afffd27e158d398bd68b321abef879d453196d083636194d6d75f90c37af"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/organization/lifecycle",
+      "source_path": "content/handbook/engineering/architecture/design-documents/organization/lifecycle.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/organization/lifecycle/",
+      "title": "Organization Lifecycle",
+      "department": "engineering",
+      "size_bytes": 11222,
+      "sha256": "5523fe94bf7ec56ef58e1a8f51693b990a025b1e7b51aab1488cbb5177f2d640"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/secret_detection/decisions/003_run_scan_within_subprocess",
+      "source_path": "content/handbook/engineering/architecture/design-documents/secret_detection/decisions/003_run_scan_within_subprocess.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_detection/decisions/003_run_scan_within_subprocess/",
+      "title": "GitLab Secret Detection ADR 003: Run scan within subprocess",
+      "department": "engineering",
+      "size_bytes": 4521,
+      "sha256": "320802545a2b2b0caeb6a438be74f3e7b4c7635c6aaf28a78d439fb4ca145843"
+    },
+    {
+      "doc_id": "engineering/architecture/design-documents/teams/decisions/005-grants_target_namespaces",
+      "source_path": "content/handbook/engineering/architecture/design-documents/teams/decisions/005-grants_target_namespaces.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/teams/decisions/005-grants_target_namespaces/",
+      "title": "ADR-005: Grants Target Namespaces",
+      "department": "engineering",
+      "size_bytes": 4282,
+      "sha256": "7552cd6d4e470b21b60476da1d8ed3fdd289d058b7469f1199bffda9baa1ceb3"
+    },
+    {
+      "doc_id": "engineering/careers/matrix/development/dev/frontend/senior",
+      "source_path": "content/handbook/engineering/careers/matrix/development/dev/frontend/senior.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/careers/matrix/development/dev/frontend/senior/",
+      "title": "Dev Career Framework: Senior Frontend Engineer",
+      "department": "engineering",
+      "size_bytes": 1540,
+      "sha256": "d908aef25acd1a0f326920fabceca9159bb23906d3b7a898b00a025f6c57ed6f"
+    },
+    {
+      "doc_id": "engineering/data-engineering/database-excellence/database-frameworks/postgresql-upgrade-cadence",
+      "source_path": "content/handbook/engineering/data-engineering/database-excellence/database-frameworks/postgresql-upgrade-cadence.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/data-engineering/database-excellence/database-frameworks/postgresql-upgrade-cadence/",
+      "title": "PostgreSQL Upgrade Cadence",
+      "department": "engineering",
+      "size_bytes": 5274,
+      "sha256": "ae03a46cde7be4f1fb79c80198f042411884c440cef7b5cbadc002bd90d8c834"
+    },
+    {
+      "doc_id": "engineering/development/sec/oncall/coverage-and-scheduling",
+      "source_path": "content/handbook/engineering/development/sec/oncall/coverage-and-scheduling.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/development/sec/oncall/coverage-and-scheduling/",
+      "title": "Coverage and Scheduling",
+      "department": "engineering",
+      "size_bytes": 4459,
+      "sha256": "306a69f868e80e6d6231643d7ac78a96a0b9314558e79bf96b06a90227cfc217"
+    },
+    {
+      "doc_id": "engineering/development/sec/security-factory/secret-detection/runbooks/secret-push-protection-monitoring",
+      "source_path": "content/handbook/engineering/development/sec/security-factory/secret-detection/runbooks/secret-push-protection-monitoring.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/development/sec/security-factory/secret-detection/runbooks/secret-push-protection-monitoring/",
+      "title": "Secret Push Protection Monitoring",
+      "department": "engineering",
+      "size_bytes": 34942,
+      "sha256": "08cf8cadbdfca713ab792d12a2bf629589673e0aa4bdc4f672ac9612c1eddb5d"
+    },
+    {
+      "doc_id": "engineering/devops/create/engineers/skip-level",
+      "source_path": "content/handbook/engineering/devops/create/engineers/skip-level.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/devops/create/engineers/skip-level/",
+      "title": "Managing Effective Skip Level Meetings",
+      "department": "engineering",
+      "size_bytes": 8202,
+      "sha256": "57681e79652f4a2f6d14c291ce7a158cbf09d39716fba02931dd5991965097a3"
+    },
+    {
+      "doc_id": "engineering/devops/runner/team-resources/index",
+      "source_path": "content/handbook/engineering/devops/runner/team-resources/index.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/devops/runner/team-resources/index/",
+      "title": "Runner Group - Team Resources",
+      "department": "engineering",
+      "size_bytes": 21572,
+      "sha256": "ecf36d3be48e130839440f1d0531962de050a2e2cf447581938fdf2f30aa15cd"
+    },
+    {
+      "doc_id": "engineering/infrastructure-platforms/developer-experience/dashboards",
+      "source_path": "content/handbook/engineering/infrastructure-platforms/developer-experience/dashboards.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/developer-experience/dashboards/",
+      "title": "Developer Experience Dashboards",
+      "department": "engineering",
+      "size_bytes": 6023,
+      "sha256": "4f62406c109f34ce0c8a4c8a7996ac2d21d8314ef333bec12919ec7a2a164888"
+    },
+    {
+      "doc_id": "engineering/infrastructure-platforms/developer-experience/data-golden-path",
+      "source_path": "content/handbook/engineering/infrastructure-platforms/developer-experience/data-golden-path.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/developer-experience/data-golden-path/",
+      "title": "Data Golden Path",
+      "department": "engineering",
+      "size_bytes": 9878,
+      "sha256": "0e7f659aaf03f6dcf7279c96579191613105d84714332232dda771cb4f81882b"
+    },
+    {
+      "doc_id": "engineering/infrastructure-platforms/developer-experience/development-health/test-health",
+      "source_path": "content/handbook/engineering/infrastructure-platforms/developer-experience/development-health/test-health.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/developer-experience/development-health/test-health/",
+      "title": "Test Health",
+      "department": "engineering",
+      "size_bytes": 2764,
+      "sha256": "6acc68c4d10cc6aa85d7a7ee378c5a825203927710a49fd2aa771b51be33e7ed"
+    },
+    {
+      "doc_id": "engineering/infrastructure-platforms/gitlab-delivery/build/vision",
+      "source_path": "content/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/vision.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/vision/",
+      "title": "Build Team Strategic Vision",
+      "department": "engineering",
+      "size_bytes": 19605,
+      "sha256": "506572ce58d01932e5323040ba0897926e753f446f1502d9bc9f5c25cc696f61"
+    },
+    {
+      "doc_id": "engineering/infrastructure-platforms/gitlab-delivery/delivery/ai-use-cases",
+      "source_path": "content/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/ai-use-cases.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/ai-use-cases/",
+      "title": "Release and Deployment LLM/AI Use Cases",
+      "department": "engineering",
+      "size_bytes": 3716,
+      "sha256": "5fbd397bd6bb3097246389b60fcdd1d1b16c7fed0179fa5437e1d6641e757350"
+    },
+    {
+      "doc_id": "engineering/infrastructure-platforms/incident-management/on-call/tier-2-path-to-tier-1",
+      "source_path": "content/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2-path-to-tier-1.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2-path-to-tier-1/",
+      "title": "Tier 2 Path to Tier 1",
+      "department": "engineering",
+      "size_bytes": 2851,
+      "sha256": "3cd8958924f6d7250d236fcace6b886f437c58111fc8a1631102e59dad9864a6"
+    },
+    {
+      "doc_id": "engineering/infrastructure-platforms/incident-management/roles/incident-lead",
+      "source_path": "content/handbook/engineering/infrastructure-platforms/incident-management/roles/incident-lead.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-management/roles/incident-lead/",
+      "title": "Incident Roles - Incident Lead",
+      "department": "engineering",
+      "size_bytes": 7124,
+      "sha256": "1945e7ca5f7397762d94c5603eea6870cab1f2ef45a84bb3f641525076b8c193"
+    },
+    {
+      "doc_id": "engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/labeling-strategy",
+      "source_path": "content/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/labeling-strategy.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/labeling-strategy/",
+      "title": "Labeling Strategy",
+      "department": "engineering",
+      "size_bytes": 6695,
+      "sha256": "4aa475339d514325b800f0b34cd361b6adb81a4956a390c3fad93a70f239c32d"
+    },
+    {
+      "doc_id": "engineering/workflow/duo-first-development",
+      "source_path": "content/handbook/engineering/workflow/duo-first-development.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/workflow/duo-first-development/",
+      "title": "Duo-First Development",
+      "department": "engineering",
+      "size_bytes": 3514,
+      "sha256": "c51b21cf77c30ea2a6ba426973c9d627c2e7ea0605df4154e4d250151a8b1512"
+    },
+    {
+      "doc_id": "engineering/workflow/engineering-comms/engineering-poster-boards",
+      "source_path": "content/handbook/engineering/workflow/engineering-comms/engineering-poster-boards.md",
+      "url": "https://handbook.gitlab.com/handbook/engineering/workflow/engineering-comms/engineering-poster-boards/",
+      "title": "Engineering Poster Boards",
+      "department": "engineering",
+      "size_bytes": 2729,
+      "sha256": "d2d787e49393f6a99b38744f4bd7e50851b55ed1669a8992f85003962591698a"
+    },
+    {
+      "doc_id": "finance/accounts-payable/corp-credit-cards",
+      "source_path": "content/handbook/finance/accounts-payable/corp-credit-cards.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/accounts-payable/corp-credit-cards/",
+      "title": "Navan Purchasing Card",
+      "department": "finance",
+      "size_bytes": 13932,
+      "sha256": "65ae3dffd3575c0a920db9ae29e0f6f442b6ab35144782ebf79c7972f8b6f512"
+    },
+    {
+      "doc_id": "finance/accounts-payable/coupa-virtual-card-guide-for-accounts-payable",
+      "source_path": "content/handbook/finance/accounts-payable/coupa-virtual-card-guide-for-accounts-payable.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/accounts-payable/coupa-virtual-card-guide-for-accounts-payable/",
+      "title": "Virtual Card Guide for Accounts Payable",
+      "department": "finance",
+      "size_bytes": 5052,
+      "sha256": "9f6da47ffdae61c2b447d8c5c9b0fe8db1ad75954da6cc442e122ca7e382e9aa"
+    },
+    {
+      "doc_id": "finance/committee-composition",
+      "source_path": "content/handbook/finance/committee-composition.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/committee-composition/",
+      "title": "Committee Composition",
+      "department": "finance",
+      "size_bytes": 8692,
+      "sha256": "a8d6db74a062ae103eff71c898d2d05c13bd490df58c110af9dcbc5c37297cae"
+    },
+    {
+      "doc_id": "finance/expenses",
+      "source_path": "content/handbook/finance/expenses.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+      "title": "Global Travel and Expense Policy",
+      "department": "finance",
+      "size_bytes": 67623,
+      "sha256": "18d286e8b3dac8faa741b72d4a3fb0c48e7dd41412e380bd3bf31ff1361f9b4c"
+    },
+    {
+      "doc_id": "finance/financial-planning-and-analysis/adaptive-insights",
+      "source_path": "content/handbook/finance/financial-planning-and-analysis/adaptive-insights.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/financial-planning-and-analysis/adaptive-insights/",
+      "title": "Adaptive Insights",
+      "department": "finance",
+      "size_bytes": 14960,
+      "sha256": "d818c311991c5bb0bede768b5cd4e2371b8ad275736d8f1293edb06857190fc9"
+    },
+    {
+      "doc_id": "finance/financial-planning-and-analysis/corporate-finance",
+      "source_path": "content/handbook/finance/financial-planning-and-analysis/corporate-finance.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/financial-planning-and-analysis/corporate-finance/",
+      "title": "Corporate FP&A",
+      "department": "finance",
+      "size_bytes": 9366,
+      "sha256": "c72c163821e2ea6186d30254a9b471dd98e30450f47ec063477ae2e2c9d85e2e"
+    },
+    {
+      "doc_id": "finance/financial-planning-and-analysis/headcount-metrics-and-processes",
+      "source_path": "content/handbook/finance/financial-planning-and-analysis/headcount-metrics-and-processes.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/financial-planning-and-analysis/headcount-metrics-and-processes/",
+      "title": "Headcount Metrics and Processes",
+      "department": "finance",
+      "size_bytes": 10707,
+      "sha256": "a5ef4f17a89e6e2575bda23eae81c4dc230eb4ddbbad657cb8b29d8e02f8d477"
+    },
+    {
+      "doc_id": "finance/growth-and-development/career-growth",
+      "source_path": "content/handbook/finance/growth-and-development/career-growth.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/growth-and-development/career-growth/",
+      "title": "Finance Learning and Development",
+      "department": "finance",
+      "size_bytes": 4521,
+      "sha256": "8b3b82db86b739b3657d2be61c8adf5d2927371036ec997f3118aa6dbccaf001"
+    },
+    {
+      "doc_id": "finance/growth-and-development/cfo-shadow-program",
+      "source_path": "content/handbook/finance/growth-and-development/cfo-shadow-program.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/growth-and-development/cfo-shadow-program/",
+      "title": "CFO Shadow Program",
+      "department": "finance",
+      "size_bytes": 10787,
+      "sha256": "59b28e00f10545fdbde9de0dbfabe278fd53328655f5ed285f3209f064efb29d"
+    },
+    {
+      "doc_id": "finance/growth-and-development/learning-development",
+      "source_path": "content/handbook/finance/growth-and-development/learning-development.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/growth-and-development/learning-development/",
+      "title": "Finance Learning and Development",
+      "department": "finance",
+      "size_bytes": 4921,
+      "sha256": "8d8c5ced096977ccd1ae07d8187e3d912da52f3528c09fbcf7c552502235672e"
+    },
+    {
+      "doc_id": "finance/investor-relations",
+      "source_path": "content/handbook/finance/investor-relations.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/investor-relations/",
+      "title": "Investor Relations",
+      "department": "finance",
+      "size_bytes": 6363,
+      "sha256": "6741c5d309eebc4268fee0704ce5fd5fee80d39dbad582add162ede5564eedbe"
+    },
+    {
+      "doc_id": "finance/jihu-support/jihu-contribution-process",
+      "source_path": "content/handbook/finance/jihu-support/jihu-contribution-process.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/jihu-support/jihu-contribution-process/",
+      "title": "JiHu contribution process",
+      "department": "finance",
+      "size_bytes": 10762,
+      "sha256": "347ae7c0f8124a1842187de053dcd22da60f5def173a5f79a8ecb0824f2f6c8e"
+    },
+    {
+      "doc_id": "finance/jihu-support/jihu-database-change-process",
+      "source_path": "content/handbook/finance/jihu-support/jihu-database-change-process.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/jihu-support/jihu-database-change-process/",
+      "title": "JiHu guidelines for database changes",
+      "department": "finance",
+      "size_bytes": 8435,
+      "sha256": "c64ac4754b36c50e20b10ae5086aee77a90eaaa62d475a23b864498ef8b7509d"
+    },
+    {
+      "doc_id": "finance/jihu-support/jihu-security-review-process",
+      "source_path": "content/handbook/finance/jihu-support/jihu-security-review-process.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/jihu-support/jihu-security-review-process/",
+      "title": "JiHu Security Review Process",
+      "department": "finance",
+      "size_bytes": 4693,
+      "sha256": "5eeb1fc1a96c627cfbe91bd3bb91c7441e537474b5acf44d77c32c1c79f06003"
+    },
+    {
+      "doc_id": "finance/jihu-support/jihu-validation-pipelines",
+      "source_path": "content/handbook/finance/jihu-support/jihu-validation-pipelines.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/jihu-support/jihu-validation-pipelines/",
+      "title": "JiHu validation pipelines",
+      "department": "finance",
+      "size_bytes": 2731,
+      "sha256": "826596f4fd8391cb1c62401582342b26193fc7440d4017288c7b06b13e555c3c"
+    },
+    {
+      "doc_id": "finance/jihu-support/release-certification",
+      "source_path": "content/handbook/finance/jihu-support/release-certification.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/jihu-support/release-certification/",
+      "title": "Release Certification",
+      "department": "finance",
+      "size_bytes": 7750,
+      "sha256": "05ef4230764ef2952c17efdd15b83a72d0fed5a8164de7faa69ce33fec5bf6ce"
+    },
+    {
+      "doc_id": "finance/procurement/consultants",
+      "source_path": "content/handbook/finance/procurement/consultants.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/consultants/",
+      "title": "External Consultant Orientation & Access Deprovisioning",
+      "department": "finance",
+      "size_bytes": 2175,
+      "sha256": "6c69791c312786399999b2337cf30fedc22b53007fbe214427d4d9fd1211d580"
+    },
+    {
+      "doc_id": "finance/procurement/coupa-faq",
+      "source_path": "content/handbook/finance/procurement/coupa-faq.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/coupa-faq/",
+      "title": "Coupa FAQ",
+      "department": "finance",
+      "size_bytes": 6910,
+      "sha256": "9d114ee14436620e664d63f404e0d4357758cf5d4cf5df57b29804565ef9bd52"
+    },
+    {
+      "doc_id": "finance/procurement/field-marketing-events",
+      "source_path": "content/handbook/finance/procurement/field-marketing-events.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/field-marketing-events/",
+      "title": "Field Marketing and Events",
+      "department": "finance",
+      "size_bytes": 6025,
+      "sha256": "eb54bf320c4a0302a6f538ada878acef524c2f795eccb3306061d47e50cdc751"
+    },
+    {
+      "doc_id": "finance/procurement/individual-use-software",
+      "source_path": "content/handbook/finance/procurement/individual-use-software.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/individual-use-software/",
+      "title": "Individual Use Software",
+      "department": "finance",
+      "size_bytes": 3833,
+      "sha256": "a8e5565724f599e12390f7c397f3748bcbfee99093be8aab4924a47de4f6ca40"
+    },
+    {
+      "doc_id": "finance/procurement/tips-for-submitting-a-zip-request",
+      "source_path": "content/handbook/finance/procurement/tips-for-submitting-a-zip-request.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/tips-for-submitting-a-zip-request/",
+      "title": "Tips for Submitting a Zip Request",
+      "department": "finance",
+      "size_bytes": 19797,
+      "sha256": "1a1fcb77e59ea58f94a75eb33a3c234a314af56c2d57e5f72752c4963a49cbc1"
+    },
+    {
+      "doc_id": "finance/procurement/vendor-guidelines/legacy-vendor-agreement-v1",
+      "source_path": "content/handbook/finance/procurement/vendor-guidelines/legacy-vendor-agreement-v1.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/vendor-guidelines/legacy-vendor-agreement-v1/",
+      "title": "Legacy Vendor Terms and Conditions v1",
+      "department": "finance",
+      "size_bytes": 16290,
+      "sha256": "7cc49324beac32cfe0aa7c1a22ea91fbacf56ac8c02700b57b7759cdbd5ef7af"
+    },
+    {
+      "doc_id": "finance/procurement/vendor-guidelines/mutual-non-disclosure-agreement",
+      "source_path": "content/handbook/finance/procurement/vendor-guidelines/mutual-non-disclosure-agreement.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/vendor-guidelines/mutual-non-disclosure-agreement/",
+      "title": "MUTUAL NON-DISCLOSURE AGREEMENT",
+      "department": "finance",
+      "size_bytes": 17056,
+      "sha256": "34ef3bf860948d73ef66947595974eb40e834f1ef3b1058c1cea1d18a6e5f5b5"
+    },
+    {
+      "doc_id": "finance/procurement/vendor-guidelines/po-terms",
+      "source_path": "content/handbook/finance/procurement/vendor-guidelines/po-terms.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/vendor-guidelines/po-terms/",
+      "title": "PURCHASE ORDER TERMS AND CONDITIONS",
+      "department": "finance",
+      "size_bytes": 9429,
+      "sha256": "7bb7a9807517ba1e51ed197f1c6e4aa28782693e7c3533947035da1ee612cd88"
+    },
+    {
+      "doc_id": "finance/procurement/vendor-guidelines/vendor-agreement",
+      "source_path": "content/handbook/finance/procurement/vendor-guidelines/vendor-agreement.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/procurement/vendor-guidelines/vendor-agreement/",
+      "title": "Vendor Terms and Conditions",
+      "department": "finance",
+      "size_bytes": 22903,
+      "sha256": "3815f6cb141dca06a25350224b4700882299f20b48bc0ae25f04d27f7935693a"
+    },
+    {
+      "doc_id": "finance/readmes/james-gladen",
+      "source_path": "content/handbook/finance/readmes/james-gladen.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/readmes/james-gladen/",
+      "title": "James (Jim) Gladen's README",
+      "department": "finance",
+      "size_bytes": 4849,
+      "sha256": "321ef43fb57b90515f62feaa458a1f6e585b7f344918f758856d8f8793eec77e"
+    },
+    {
+      "doc_id": "finance/readmes/julie-malloy",
+      "source_path": "content/handbook/finance/readmes/julie-malloy.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/readmes/julie-malloy/",
+      "title": "Julie Malloy's README",
+      "department": "finance",
+      "size_bytes": 7290,
+      "sha256": "bedc9bb39715b442c69be8eef12cd4b4671df6a4871548182f84b3374441b592"
+    },
+    {
+      "doc_id": "finance/readmes/yao-chew",
+      "source_path": "content/handbook/finance/readmes/yao-chew.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/readmes/yao-chew/",
+      "title": "Yao Chew's README",
+      "department": "finance",
+      "size_bytes": 7485,
+      "sha256": "166c174ae7ea0f36a9fd930026069bd6f32d2ce5d199faddece9f323d09e3c1f"
+    },
+    {
+      "doc_id": "finance/spending-company-money",
+      "source_path": "content/handbook/finance/spending-company-money.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/spending-company-money/",
+      "title": "Spending Company Money",
+      "department": "finance",
+      "size_bytes": 3812,
+      "sha256": "d08dca36457b978e0206e65a390fe827c2fd14bbdcfd1913c6e662d1b6c85846"
+    },
+    {
+      "doc_id": "finance/travel/sponsored",
+      "source_path": "content/handbook/finance/travel/sponsored.md",
+      "url": "https://handbook.gitlab.com/handbook/finance/travel/sponsored/",
+      "title": "Sponsored Travel",
+      "department": "finance",
+      "size_bytes": 5549,
+      "sha256": "30bb69ce49613603df4b4f0479eb36dcf5d1a7f50a8b381e50c8f9e255383ce4"
+    },
+    {
+      "doc_id": "hiring/candidate-faq/recruitment-privacy-policy",
+      "source_path": "content/handbook/hiring/candidate-faq/recruitment-privacy-policy.md",
+      "url": "https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/",
+      "title": "Recruitment Privacy Policy",
+      "department": "hr",
+      "size_bytes": 12213,
+      "sha256": "44fd4876e0e12072353aed69e0bded1693ce71ae02dddb6fb9114abda2b4e21a"
+    },
+    {
+      "doc_id": "hiring/conducting-a-gitlab-interview",
+      "source_path": "content/handbook/hiring/conducting-a-gitlab-interview.md",
+      "url": "https://handbook.gitlab.com/handbook/hiring/conducting-a-gitlab-interview/",
+      "title": "Conducting a GitLab Interview",
+      "department": "hr",
+      "size_bytes": 25905,
+      "sha256": "47c7751c3f37bd1efdf9e02330d0326de1775059688b6ef281facd1200dc1c46"
+    },
+    {
+      "doc_id": "hiring/interviewing/infrastructure-interview",
+      "source_path": "content/handbook/hiring/interviewing/infrastructure-interview.md",
+      "url": "https://handbook.gitlab.com/handbook/hiring/interviewing/infrastructure-interview/",
+      "title": "Interviewing at GitLab - Infrastructure",
+      "department": "hr",
+      "size_bytes": 10439,
+      "sha256": "3c10ebd576aa8f66b638d72e6ae4922d81daad56169ed016535dfa1190c74ae2"
+    },
+    {
+      "doc_id": "hiring/referral-operations",
+      "source_path": "content/handbook/hiring/referral-operations.md",
+      "url": "https://handbook.gitlab.com/handbook/hiring/referral-operations/",
+      "title": "Referral Operations",
+      "department": "hr",
+      "size_bytes": 7145,
+      "sha256": "f2bf0f3e1b79690c2ea019cc88ab07c9716d2dc5c15a74f9805004a8166c2bbe"
+    },
+    {
+      "doc_id": "labor-and-employment-notices/offboarding-documents",
+      "source_path": "content/handbook/labor-and-employment-notices/offboarding-documents.md",
+      "url": "https://handbook.gitlab.com/handbook/labor-and-employment-notices/offboarding-documents/",
+      "title": "Offboarding Documents & Notices",
+      "department": "hr",
+      "size_bytes": 6500,
+      "sha256": "b4623bb3a294ed73a0d6bd7400a581bcf016a3fe9e8dc9f1985206ed05b6a87b"
+    },
+    {
+      "doc_id": "legal/commercial/index",
+      "source_path": "content/handbook/legal/commercial/index.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/commercial/index/",
+      "title": "Commercial Legal",
+      "department": "legal",
+      "size_bytes": 1622,
+      "sha256": "af035b343244a7689b6438e74e59919174f6003e20729ff8a511d639a217360f"
+    },
+    {
+      "doc_id": "legal/competitor-discussion-guidelines",
+      "source_path": "content/handbook/legal/competitor-discussion-guidelines.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/competitor-discussion-guidelines/",
+      "title": "Guidelines on public discussion of competitor product features",
+      "department": "legal",
+      "size_bytes": 3733,
+      "sha256": "43358c6e1cf59fa975e9b4c0be26c484e1d22f7c5f4110d05330a21d0b355ea5"
+    },
+    {
+      "doc_id": "legal/conference-sweepstakes-rules",
+      "source_path": "content/handbook/legal/conference-sweepstakes-rules.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/conference-sweepstakes-rules/",
+      "title": "Conference Sweepstakes Official Rules",
+      "department": "legal",
+      "size_bytes": 10561,
+      "sha256": "d7d819351b8229b3a9c70d337d10c722a3a3ce5e132071bc5444160fb54d8301"
+    },
+    {
+      "doc_id": "legal/eu-data-act-terms",
+      "source_path": "content/handbook/legal/eu-data-act-terms.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/eu-data-act-terms/",
+      "title": "EU Data Act Supplemental Terms",
+      "department": "legal",
+      "size_bytes": 3129,
+      "sha256": "340ed18762b30ddde25d2be98195c0fb34b49410ecdc4b65a31ce87dc33b2703"
+    },
+    {
+      "doc_id": "legal/external-materials-compliance-tips",
+      "source_path": "content/handbook/legal/external-materials-compliance-tips.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/external-materials-compliance-tips/",
+      "title": "External Materials Compliance Tips",
+      "department": "legal",
+      "size_bytes": 4584,
+      "sha256": "65e860981e384e64eb81df14ce06072221ebccbf0dd62aa2a511d654c16d9e4d"
+    },
+    {
+      "doc_id": "legal/legacy/data-processing-addendum-and-standard-contractual-clauses",
+      "source_path": "content/handbook/legal/legacy/data-processing-addendum-and-standard-contractual-clauses.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/legacy/data-processing-addendum-and-standard-contractual-clauses/",
+      "title": "LEGACY: Data Processing Addendum and Standard Contractual Clauses",
+      "department": "legal",
+      "size_bytes": 40670,
+      "sha256": "bcb29530c9fa689a1f5653efdeadc9a19d04950e7b9cfe543d8081b99b46fce9"
+    },
+    {
+      "doc_id": "legal/legacy/legacy-psa-v2",
+      "source_path": "content/handbook/legal/legacy/legacy-psa-v2.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/legacy/legacy-psa-v2/",
+      "title": "GitLab Professional Services Agreement V2",
+      "department": "legal",
+      "size_bytes": 28280,
+      "sha256": "4c7cba00749550fe3fc3a3a2de52785e924f4e965e7175916063a321625cee7d"
+    },
+    {
+      "doc_id": "legal/legacy/legacy-subscription-agreement-v7",
+      "source_path": "content/handbook/legal/legacy/legacy-subscription-agreement-v7.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/legacy/legacy-subscription-agreement-v7/",
+      "title": "Legacy GitLab Subscription Agreement V7",
+      "department": "legal",
+      "size_bytes": 58519,
+      "sha256": "5249b2f04ac271277fa2165919c402a711ab5851e89e5974f1ef0c7c0983e739"
+    },
+    {
+      "doc_id": "legal/legacy/privacy-statement",
+      "source_path": "content/handbook/legal/legacy/privacy-statement.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/legacy/privacy-statement/",
+      "title": "LEGACY: Privacy Statement",
+      "department": "legal",
+      "size_bytes": 25345,
+      "sha256": "fb40d0702313d00a82626e2fee1aff832928c5338b207acc32d8295c78f00b3a"
+    },
+    {
+      "doc_id": "legal/nda",
+      "source_path": "content/handbook/legal/nda.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/nda/",
+      "title": "Non-Disclosure Agreement Process",
+      "department": "legal",
+      "size_bytes": 3214,
+      "sha256": "89a53d1097def811dfc72d139162b6cb2fa851401dee3966b70dff3a428f913f"
+    },
+    {
+      "doc_id": "legal/readmes/miguelsilva",
+      "source_path": "content/handbook/legal/readmes/miguelsilva.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/readmes/miguelsilva/",
+      "title": "Miguel Silva's README",
+      "department": "legal",
+      "size_bytes": 2336,
+      "sha256": "269bac406a55a6b87ea076ab0328cb8d4ffb5af5096e8658b0c0292f96002a65"
+    },
+    {
+      "doc_id": "legal/record-retention-policy",
+      "source_path": "content/handbook/legal/record-retention-policy.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/record-retention-policy/",
+      "title": "Record Retention Policy",
+      "department": "legal",
+      "size_bytes": 21509,
+      "sha256": "d4d8c4812e503b16666af8b17b08b4f3036f97b6736e4f9fbee7f5039d83841c"
+    },
+    {
+      "doc_id": "legal/safe-framework/index",
+      "source_path": "content/handbook/legal/safe-framework/index.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/safe-framework/index/",
+      "title": "GitLab SAFE Framework",
+      "department": "legal",
+      "size_bytes": 13002,
+      "sha256": "06b31945cff783fd8a0662ef023f82959fec307a0db3f8b829feda8b6ea8e7ac"
+    },
+    {
+      "doc_id": "legal/testing-agreement-v1",
+      "source_path": "content/handbook/legal/testing-agreement-v1.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/testing-agreement-v1/",
+      "title": "GitLab Testing Agreement v1",
+      "department": "legal",
+      "size_bytes": 10138,
+      "sha256": "d35c2d92d4c9a055933ab6089308a853171a72acf048b473234fca0fb4f9f0d9"
+    },
+    {
+      "doc_id": "legal/testing-agreement",
+      "source_path": "content/handbook/legal/testing-agreement.md",
+      "url": "https://handbook.gitlab.com/handbook/legal/testing-agreement/",
+      "title": "",
+      "department": "legal",
+      "size_bytes": 11289,
+      "sha256": "59cfe1281ff3076504bbb5fcd2bbe1fe1b739519f7ab7cd9d10d5bf005261c9a"
+    },
+    {
+      "doc_id": "people-group/360-feedback",
+      "source_path": "content/handbook/people-group/360-feedback.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/360-feedback/",
+      "title": "360 Feedback",
+      "department": "hr",
+      "size_bytes": 15671,
+      "sha256": "ffa90e5fb56baaab83174357235fabe4a7708f444060950b8befc2a2bbbeede3"
+    },
+    {
+      "doc_id": "people-group/acceptable-use-policy",
+      "source_path": "content/handbook/people-group/acceptable-use-policy.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+      "title": "GitLab Internal Acceptable Use Policy",
+      "department": "hr",
+      "size_bytes": 21916,
+      "sha256": "31811c955c6a36c1e4cd1af4328bf3c1e40a5687082c3bea9521151c24bd0ba3"
+    },
+    {
+      "doc_id": "people-group/celebrations",
+      "source_path": "content/handbook/people-group/celebrations.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/celebrations/",
+      "title": "New Hires, Celebrations and Significant Life Events",
+      "department": "hr",
+      "size_bytes": 5823,
+      "sha256": "6d0ff0694c181158567815174a704fef42ecc755bf907974a4465067db1e4ebc"
+    },
+    {
+      "doc_id": "people-group/competencies",
+      "source_path": "content/handbook/people-group/competencies.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/competencies/",
+      "title": "Competencies",
+      "department": "hr",
+      "size_bytes": 8382,
+      "sha256": "c39cd3fa7f3926965b267b9360e0ecb2e4100e2c8165b4d4997a6a3aa84ac736"
+    },
+    {
+      "doc_id": "people-group/directly-responsible-individuals",
+      "source_path": "content/handbook/people-group/directly-responsible-individuals.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/",
+      "title": "Directly Responsible Individuals (DRI)",
+      "department": "hr",
+      "size_bytes": 7418,
+      "sha256": "77909eacf4c4afbfb67a7246863853d14e81e5113f0dc78c770a39a1856eff05"
+    },
+    {
+      "doc_id": "people-group/employment-branding/content-library",
+      "source_path": "content/handbook/people-group/employment-branding/content-library.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/employment-branding/content-library/",
+      "title": "Content library - life at GitLab",
+      "department": "hr",
+      "size_bytes": 17614,
+      "sha256": "5f2cb34e09c8eb802b6ba2ad46bf073c6fd2e0b1da08f3de302114fb416127a2"
+    },
+    {
+      "doc_id": "people-group/employment-branding/people-communications",
+      "source_path": "content/handbook/people-group/employment-branding/people-communications.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/employment-branding/people-communications/",
+      "title": "People communications & team member engagement",
+      "department": "hr",
+      "size_bytes": 24166,
+      "sha256": "21ff8d1f85f7c8c28ae4ac9f92fde448dda582ebb9309e0f5ec7a81ff746d3df"
+    },
+    {
+      "doc_id": "people-group/engagement",
+      "source_path": "content/handbook/people-group/engagement.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/engagement/",
+      "title": "Engagement Surveys and Employer Awards",
+      "department": "hr",
+      "size_bytes": 49898,
+      "sha256": "0317e4a9388d18b181b0ee982aba63cc697c2882e490a8a4795e473fa01cfd11"
+    },
+    {
+      "doc_id": "people-group/general-onboarding/mr-buddies",
+      "source_path": "content/handbook/people-group/general-onboarding/mr-buddies.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/general-onboarding/mr-buddies/",
+      "title": "Merge Request Buddies",
+      "department": "hr",
+      "size_bytes": 2396,
+      "sha256": "fc71c53faa384f153779ccaf31bbedbe9b860880522e8606516c4233f8d85cab"
+    },
+    {
+      "doc_id": "people-group/general-onboarding/onboarding-buddies",
+      "source_path": "content/handbook/people-group/general-onboarding/onboarding-buddies.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/general-onboarding/onboarding-buddies/",
+      "title": "GitLab Onboarding Buddies",
+      "department": "hr",
+      "size_bytes": 11318,
+      "sha256": "0421e283dcdb917015b6c4a1536169b3ba9d1fab014c2b3457f0b3c0e00bf610"
+    },
+    {
+      "doc_id": "people-group/guidance-on-feedback",
+      "source_path": "content/handbook/people-group/guidance-on-feedback.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/guidance-on-feedback/",
+      "title": "Guidance on Feedback",
+      "department": "hr",
+      "size_bytes": 14416,
+      "sha256": "3a7007a0f1358c0001859a775cd9bdac9f62de5cb7d4ad897301bf183f945a71"
+    },
+    {
+      "doc_id": "people-group/incident-response",
+      "source_path": "content/handbook/people-group/incident-response.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/incident-response/",
+      "title": "Incident Response",
+      "department": "hr",
+      "size_bytes": 4268,
+      "sha256": "cfdc66a6bbe51422a2828b179dfaace6f0f94c93e2c150ad9002b849208fc94f"
+    },
+    {
+      "doc_id": "people-group/learning-and-development/growth-and-development/tax",
+      "source_path": "content/handbook/people-group/learning-and-development/growth-and-development/tax.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/tax/",
+      "title": "Tax Impacts of Different Growth & Development Benefits",
+      "department": "hr",
+      "size_bytes": 11714,
+      "sha256": "8f16615d0a9fd5fff5aecb7e90b0f8811484509c398b6c840dd45b42878ebcb7"
+    },
+    {
+      "doc_id": "people-group/learning-and-development/hone",
+      "source_path": "content/handbook/people-group/learning-and-development/hone.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/hone/",
+      "title": "Hone Partnership",
+      "department": "hr",
+      "size_bytes": 3643,
+      "sha256": "b283467f6478bd9ea09de5fe73d07d024dc5a5b6799408579f59275dab803068"
+    },
+    {
+      "doc_id": "people-group/learning-and-development/internship-for-learning",
+      "source_path": "content/handbook/people-group/learning-and-development/internship-for-learning.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/internship-for-learning/",
+      "title": "Internship for Learning",
+      "department": "hr",
+      "size_bytes": 4274,
+      "sha256": "9d150006d7ee85c0c2e13ce232bc33fd599a262e806485394caebea4cec9dff4"
+    },
+    {
+      "doc_id": "people-group/learning-and-development/self-paced-learning",
+      "source_path": "content/handbook/people-group/learning-and-development/self-paced-learning.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/self-paced-learning/",
+      "title": "Self-Paced External Trainings",
+      "department": "hr",
+      "size_bytes": 4007,
+      "sha256": "1a9483452c411b19f79265dc30baf4104421dfeab33f0a083f9a7e6e7dd21ca7"
+    },
+    {
+      "doc_id": "people-group/offboarding/offboarding_standards",
+      "source_path": "content/handbook/people-group/offboarding/offboarding_standards.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/offboarding/offboarding_standards/",
+      "title": "GitLab Offboarding Standards",
+      "department": "hr",
+      "size_bytes": 9216,
+      "sha256": "7e2cbc42b09cb534aa0e6d5a48f7938cd7e9785f55e766b7a708e96819144d24"
+    },
+    {
+      "doc_id": "people-group/organizational-change-management",
+      "source_path": "content/handbook/people-group/organizational-change-management.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/organizational-change-management/",
+      "title": "Organizational Change Management",
+      "department": "hr",
+      "size_bytes": 14186,
+      "sha256": "35daa61d9781b104c742d4be77265dcf731c6db279c7192a1069fc2954364960"
+    },
+    {
+      "doc_id": "people-group/people-ops-tech-analytics/people-analytics/data-governance",
+      "source_path": "content/handbook/people-group/people-ops-tech-analytics/people-analytics/data-governance.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/people-ops-tech-analytics/people-analytics/data-governance/",
+      "title": "People Analytics Data Governance",
+      "department": "hr",
+      "size_bytes": 7463,
+      "sha256": "f9c70170a04cb1223e1c36ea876b96d76c896189718f0b91d4ddc8649e2d45fd"
+    },
+    {
+      "doc_id": "people-group/people-ops-tech-analytics/people-analytics/survey-support",
+      "source_path": "content/handbook/people-group/people-ops-tech-analytics/people-analytics/survey-support.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/people-ops-tech-analytics/people-analytics/survey-support/",
+      "title": "People Analytics Survey Support",
+      "department": "hr",
+      "size_bytes": 7527,
+      "sha256": "ca1d3c5b71fb0f06bdad97e6c2c691beb878124752a95ddaa3469ef056d257c2"
+    },
+    {
+      "doc_id": "people-group/promotions-transfers",
+      "source_path": "content/handbook/people-group/promotions-transfers.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/promotions-transfers/",
+      "title": "Promotions and Transfers",
+      "department": "hr",
+      "size_bytes": 59199,
+      "sha256": "618703b11d3880746fef8590994430ff035474cb8a284be2d65828136569699c"
+    },
+    {
+      "doc_id": "people-group/pronouns",
+      "source_path": "content/handbook/people-group/pronouns.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/pronouns/",
+      "title": "Pronoun Guidance and Information",
+      "department": "hr",
+      "size_bytes": 11108,
+      "sha256": "0705212d495d5788d54f2cd02246bd489a8ec9c93788634da48453cd0b7d7371"
+    },
+    {
+      "doc_id": "people-group/quarterly-talent-review",
+      "source_path": "content/handbook/people-group/quarterly-talent-review.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/quarterly-talent-review/",
+      "title": "Quarterly Talent Review (QTR)",
+      "department": "hr",
+      "size_bytes": 4490,
+      "sha256": "d14cecfd6ea2dd209439584df7679792cea8d8e4744cf5fa5fd3337ed8d658d3"
+    },
+    {
+      "doc_id": "people-group/relocation",
+      "source_path": "content/handbook/people-group/relocation.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/relocation/",
+      "title": "Relocation",
+      "department": "hr",
+      "size_bytes": 49435,
+      "sha256": "94cfb99c4c243a186ea56140594f59f22da1d96f5c7f81f46050268836b1b066"
+    },
+    {
+      "doc_id": "people-group/talent-assessment",
+      "source_path": "content/handbook/people-group/talent-assessment.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/talent-assessment/",
+      "title": "Talent Assessment",
+      "department": "hr",
+      "size_bytes": 97311,
+      "sha256": "b64baaf7136acac5b8bba252332219550740d61bb18e5810f8f292ae00a10b07"
+    },
+    {
+      "doc_id": "people-group/talent-development-program",
+      "source_path": "content/handbook/people-group/talent-development-program.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/talent-development-program/",
+      "title": "Talent Development Program",
+      "department": "hr",
+      "size_bytes": 3295,
+      "sha256": "b3b2c9e77911c25692e8b76c87a5d588d7300dec7c69df9645631754e34e420a"
+    },
+    {
+      "doc_id": "people-group/time-off-and-absence/leave-types",
+      "source_path": "content/handbook/people-group/time-off-and-absence/leave-types.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+      "title": "Leave Types",
+      "department": "hr",
+      "size_bytes": 18937,
+      "sha256": "79d4dc410fb27c6da95bb844f740d0c38ce473036516d61b5dde3e0a04ba2330"
+    },
+    {
+      "doc_id": "people-group/time-off-and-absence/time-away-philosophy",
+      "source_path": "content/handbook/people-group/time-off-and-absence/time-away-philosophy.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-away-philosophy/",
+      "title": "Time Away Philosophy",
+      "department": "hr",
+      "size_bytes": 17728,
+      "sha256": "2bda936a42706979339909b04125e1382564df4aa6f91d28a6a6fedf634c6466"
+    },
+    {
+      "doc_id": "people-group/time-off-and-absence/time-off-types",
+      "source_path": "content/handbook/people-group/time-off-and-absence/time-off-types.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+      "title": "Time Off Types",
+      "department": "hr",
+      "size_bytes": 31345,
+      "sha256": "3db32b26ee9a141b4c07005516d7f717fe80e56351d3c45eb0ac795e5d94f0a3"
+    },
+    {
+      "doc_id": "people-group/visas",
+      "source_path": "content/handbook/people-group/visas.md",
+      "url": "https://handbook.gitlab.com/handbook/people-group/visas/",
+      "title": "Visas",
+      "department": "hr",
+      "size_bytes": 45158,
+      "sha256": "0616a60dd023487fae3b378b597d7ff27685a1989c86b725260751afd3c780ee"
+    },
+    {
+      "doc_id": "people-policies/france-sas/remote-work-charter",
+      "source_path": "content/handbook/people-policies/france-sas/remote-work-charter.md",
+      "url": "https://handbook.gitlab.com/handbook/people-policies/france-sas/remote-work-charter/",
+      "title": "GitLab France S.A.S. Remote Work Charter",
+      "department": "hr",
+      "size_bytes": 26069,
+      "sha256": "527bb04d4a2c4a59821ae8d52f4e58101c9006adccce4d23c21d4af0ea079f71"
+    },
+    {
+      "doc_id": "people-policies/india-ltd/india-eop-policy",
+      "source_path": "content/handbook/people-policies/india-ltd/india-eop-policy.md",
+      "url": "https://handbook.gitlab.com/handbook/people-policies/india-ltd/india-eop-policy/",
+      "title": "GitLab India Private Limited EOP Policy",
+      "department": "hr",
+      "size_bytes": 12093,
+      "sha256": "9dcb8f75f5eed8f05fca569559a1e2ba81d55f87a10e876c4ca1ee741141e48e"
+    },
+    {
+      "doc_id": "people-policies/india-ltd/india-sexual-harassment-policy",
+      "source_path": "content/handbook/people-policies/india-ltd/india-sexual-harassment-policy.md",
+      "url": "https://handbook.gitlab.com/handbook/people-policies/india-ltd/india-sexual-harassment-policy/",
+      "title": "GitLab India Private Limited Policy Against Sexual Harassment",
+      "department": "hr",
+      "size_bytes": 15870,
+      "sha256": "53305372d0a93429c4ca39cb6c7c3182a2225e214e8990775bf7a0e478637c3a"
+    },
+    {
+      "doc_id": "people-policies/leave-of-absence/us",
+      "source_path": "content/handbook/people-policies/leave-of-absence/us.md",
+      "url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+      "title": "United States Leave of Absence Policies",
+      "department": "hr",
+      "size_bytes": 39254,
+      "sha256": "98c21d0534985da06487151abb8771b45696bec4a217cfb0cf29d178ddcf7f98"
+    },
+    {
+      "doc_id": "security/customer-requests",
+      "source_path": "content/handbook/security/customer-requests.md",
+      "url": "https://handbook.gitlab.com/handbook/security/customer-requests/",
+      "title": "Providing assistance to GitLab.com customers during customer-based security incidents",
+      "department": "security",
+      "size_bytes": 9663,
+      "sha256": "10b942d7c5ec971ed5891d64badef9c4b5ad3f1a98dc02f93012d0e847619608"
+    },
+    {
+      "doc_id": "security/okr",
+      "source_path": "content/handbook/security/okr.md",
+      "url": "https://handbook.gitlab.com/handbook/security/okr/",
+      "title": "Security OKRs",
+      "department": "security",
+      "size_bytes": 8674,
+      "sha256": "6b6eb72951086cb4937cceccc775f200378b25a1d2beda1bbc44b12567c8eb8b"
+    },
+    {
+      "doc_id": "security/policies_and_standards/physical-security-standard-for-company-assets",
+      "source_path": "content/handbook/security/policies_and_standards/physical-security-standard-for-company-assets.md",
+      "url": "https://handbook.gitlab.com/handbook/security/policies_and_standards/physical-security-standard-for-company-assets/",
+      "title": "Physical Security Standard for Company Assets",
+      "department": "security",
+      "size_bytes": 4855,
+      "sha256": "8a0df29e220c508181cd6e5da9b26995c5814cfe648d4aef7e93f1d1b33b4a70"
+    },
+    {
+      "doc_id": "security/product-security/application-security/runbooks/vulnerability-triage",
+      "source_path": "content/handbook/security/product-security/application-security/runbooks/vulnerability-triage.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/application-security/runbooks/vulnerability-triage/",
+      "title": "Vulnerability Triage",
+      "department": "security",
+      "size_bytes": 8087,
+      "sha256": "b4769691d65cd798fd241bd3b0d2b93b2efb804d7c9a4e7e6926d68436dea37e"
+    },
+    {
+      "doc_id": "security/product-security/psirt/runbooks/unintended-vuln-disclosure",
+      "source_path": "content/handbook/security/product-security/psirt/runbooks/unintended-vuln-disclosure.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/psirt/runbooks/unintended-vuln-disclosure/",
+      "title": "Handling unintended vulnerability disclosures",
+      "department": "security",
+      "size_bytes": 6057,
+      "sha256": "16dfa4b8e09ac1928602f0a0923297c78cda66cb3f95492db43e28c34f9fc97d"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/appsec-operations/psirt-services",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/appsec-operations/psirt-services.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/appsec-operations/psirt-services/",
+      "title": "Product Security Incident Response Team (PSIRT) Services Overview",
+      "department": "security",
+      "size_bytes": 3528,
+      "sha256": "1eba002a37a7ff8e59849b19c1b719609b927d832213b584b13bc66e304b9dac"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/appsec-organization",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/appsec-organization.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/appsec-organization/",
+      "title": "Application Security Team Organization",
+      "department": "security",
+      "size_bytes": 3352,
+      "sha256": "d2457a7e602daf5de9691a52dca17ae5318cd992ae6d2301aae22671cfe8988c"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/metrics/key-performance-indicators",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/metrics/key-performance-indicators.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/metrics/key-performance-indicators/",
+      "title": "Application Security - Key Performance Indicators",
+      "department": "security",
+      "size_bytes": 2563,
+      "sha256": "9a3c465ffe29a6f064f3d9cfb6e9163e71dba382d03cf33cb73fd8b1e3fb522a"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/runbooks/faq",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/faq.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/faq/",
+      "title": "AppSec Frequently Asked Questions",
+      "department": "security",
+      "size_bytes": 3010,
+      "sha256": "da9c08207a32669af0588daeaa57e9674f95ee397fb815988206132d584eecde"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/runbooks/federal-appsec-container-scanning-review",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/federal-appsec-container-scanning-review.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/federal-appsec-container-scanning-review/",
+      "title": "Federal AppSec Container Scan Result Review Process",
+      "department": "security",
+      "size_bytes": 4549,
+      "sha256": "2a5ee65af2660d498bc8b448d83ee6a8ff1cc8e7204bad4a06dd8c9dd8068e55"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/runbooks/holiday-coverage",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/holiday-coverage.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/holiday-coverage/",
+      "title": "AppSec Holiday and Friends and Family Day Coverage",
+      "department": "security",
+      "size_bytes": 2972,
+      "sha256": "c884f4e228bffa4e113b2b7cf3a4f5c2211bc748d4f62d9e2118c355d74cf24a"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/runbooks/investigating-package-hunter-findings",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/investigating-package-hunter-findings.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/investigating-package-hunter-findings/",
+      "title": "Investigating Package Hunter Findings",
+      "department": "security",
+      "size_bytes": 5017,
+      "sha256": "664d9400e7b8eb4a158eaa16b10a3e3dc687991386120bae853d3503f3a6ed64"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/runbooks/jihu-contribution-merge-monitor-reports",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/jihu-contribution-merge-monitor-reports.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/jihu-contribution-merge-monitor-reports/",
+      "title": "JiHu Contribution Merge Monitor Reports",
+      "department": "security",
+      "size_bytes": 3835,
+      "sha256": "ae15463a79c0bd3942c14bb0c85c0bbe8e5dd55ab57d191829d92fc376cafcdd"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/application-security/runbooks/security-dashboard-review",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/security-dashboard-review.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/security-dashboard-review/",
+      "title": "Security Dashboard Review",
+      "department": "security",
+      "size_bytes": 5331,
+      "sha256": "3fb2f03662827f24d8fc220fbf8b14dc0a8f8c3c8d912e77b56b07e5c537f3be"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/product-security-engineering/runbooks/hackerone-tooling",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/product-security-engineering/runbooks/hackerone-tooling.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/product-security-engineering/runbooks/hackerone-tooling/",
+      "title": "HackerOne Tooling",
+      "department": "security",
+      "size_bytes": 1797,
+      "sha256": "7e8412618b0f4448f0d804d6f2633c7f9811ee8f7cb3f90e5a5bc452e9ef55dd"
+    },
+    {
+      "doc_id": "security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks",
+      "source_path": "content/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks/",
+      "title": "Well-Articulated Product Security Risks Guide",
+      "department": "security",
+      "size_bytes": 2941,
+      "sha256": "28c345c202749301e608f46ba84da2699c3c8bdcc41119e6e8e240777e65e735"
+    },
+    {
+      "doc_id": "security/product-security/vulnerability-management/development-labels",
+      "source_path": "content/handbook/security/product-security/vulnerability-management/development-labels.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/development-labels/",
+      "title": "Development Labels",
+      "department": "security",
+      "size_bytes": 2825,
+      "sha256": "d1925b2f28c1d33b9cd82b14241c8a19299f077fde1c2aa69ed3190b74569a0e"
+    },
+    {
+      "doc_id": "security/product-security/vulnerability-management/runbooks/supply-chain-investigations",
+      "source_path": "content/handbook/security/product-security/vulnerability-management/runbooks/supply-chain-investigations.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/runbooks/supply-chain-investigations/",
+      "title": "Software Supply Chain Vulnerability Investigations",
+      "department": "security",
+      "size_bytes": 6267,
+      "sha256": "e581b8ec500be05bfe637cde120a12241019295e61400f977e7007a8b1a3a2bf"
+    },
+    {
+      "doc_id": "security/product-security/vulnerability-management/what-does-fixed-mean",
+      "source_path": "content/handbook/security/product-security/vulnerability-management/what-does-fixed-mean.md",
+      "url": "https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/what-does-fixed-mean/",
+      "title": "Vulnerability Management Definition: What Does Fixed Mean?",
+      "department": "security",
+      "size_bytes": 3602,
+      "sha256": "4a69961e3ee676fd903120a9beb3ef81afb970a82e861c3d46d4320c79110853"
+    },
+    {
+      "doc_id": "security/readmes/chaim-mazal",
+      "source_path": "content/handbook/security/readmes/chaim-mazal.md",
+      "url": "https://handbook.gitlab.com/handbook/security/readmes/chaim-mazal/",
+      "title": "Chaim Mazal - CISO - README",
+      "department": "security",
+      "size_bytes": 6682,
+      "sha256": "e486d39413161154f6665de33f95686d6d35587ba9617b4002dd5e9933a2a145"
+    },
+    {
+      "doc_id": "security/responding-to-ransomware",
+      "source_path": "content/handbook/security/responding-to-ransomware.md",
+      "url": "https://handbook.gitlab.com/handbook/security/responding-to-ransomware/",
+      "title": "Responding to Ransomware",
+      "department": "security",
+      "size_bytes": 3537,
+      "sha256": "5409dae3f8bed8bc6849a052f6d1a9462b15ed02fed1e62ab29f4a247b5421b7"
+    },
+    {
+      "doc_id": "security/security-and-technology-policies/penetration-testing-policy",
+      "source_path": "content/handbook/security/security-and-technology-policies/penetration-testing-policy.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-and-technology-policies/penetration-testing-policy/",
+      "title": "Penetration Testing Policy",
+      "department": "security",
+      "size_bytes": 2271,
+      "sha256": "8fb8ba0c0cfc75dcacff349faa484932aa9c208d29f1b807d0ab696ea4bd5989"
+    },
+    {
+      "doc_id": "security/security-and-technology-policy-exception",
+      "source_path": "content/handbook/security/security-and-technology-policy-exception.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-and-technology-policy-exception/",
+      "title": "Security and Technology Policy Exception Process",
+      "department": "security",
+      "size_bytes": 3689,
+      "sha256": "901229e75e35417575a940a076ba4da0364d76d999258f98f27659ee4ca30dac"
+    },
+    {
+      "doc_id": "security/security-assurance/field-security/answerbase_quality_guide",
+      "source_path": "content/handbook/security/security-assurance/field-security/answerbase_quality_guide.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/field-security/answerbase_quality_guide/",
+      "title": "AnswerBase Quality Guide",
+      "department": "security",
+      "size_bytes": 2260,
+      "sha256": "f5e889f51cb2b0b36ecc60dc62b1cee29ec60f8e198a97d230494229aa9e5fd3"
+    },
+    {
+      "doc_id": "security/security-assurance/field-security/fsstp",
+      "source_path": "content/handbook/security/security-assurance/field-security/fsstp.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/field-security/fsstp/",
+      "title": "Field Security Sales Training Program",
+      "department": "security",
+      "size_bytes": 3960,
+      "sha256": "ded5dfbf7edd1fe36cf7ee1645c9b2de50b9b4b902461cd12c0ab6f8e7301702"
+    },
+    {
+      "doc_id": "security/security-assurance/field-security/independent_security_assurance",
+      "source_path": "content/handbook/security/security-assurance/field-security/independent_security_assurance.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/field-security/independent_security_assurance/",
+      "title": "Independent Security Assurance",
+      "department": "security",
+      "size_bytes": 4371,
+      "sha256": "54c057085394e5f3843252db69a84eb46f32e8dfe63b9c01c10f53301f71a19f"
+    },
+    {
+      "doc_id": "security/security-assurance/governance/phishing",
+      "source_path": "content/handbook/security/security-assurance/governance/phishing.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/phishing/",
+      "title": "Phishing Program",
+      "department": "security",
+      "size_bytes": 18697,
+      "sha256": "057b03b94e33730d8fe6e034bd98febab8275f2b5c382532b916618b56364040"
+    },
+    {
+      "doc_id": "security/security-assurance/governance/sec-training",
+      "source_path": "content/handbook/security/security-assurance/governance/sec-training.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-training/",
+      "title": "Security Awareness Training Standard",
+      "department": "security",
+      "size_bytes": 5412,
+      "sha256": "a3fa4519e3409573f711128bb98a3760bd9c57f432ec02830d1025767cd1f8f3"
+    },
+    {
+      "doc_id": "security/security-assurance/governance_and_field_security_team_charter",
+      "source_path": "content/handbook/security/security-assurance/governance_and_field_security_team_charter.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/governance_and_field_security_team_charter/",
+      "title": "Security Enablement Team Charter",
+      "department": "security",
+      "size_bytes": 5786,
+      "sha256": "7d54c37d3b432dc548ac16e6e311dc82e4233c722f2c5ee6061f11ebbee26a09"
+    },
+    {
+      "doc_id": "security/security-assurance/security-compliance/poam-deviation-request-procedure",
+      "source_path": "content/handbook/security/security-assurance/security-compliance/poam-deviation-request-procedure.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/security-compliance/poam-deviation-request-procedure/",
+      "title": "FedRAMP Vulnerability Deviation Request Procedure",
+      "department": "security",
+      "size_bytes": 16019,
+      "sha256": "eca8481d5b4d8d8d733ba107dda7a705b0c3d4e97d2a1a828dffa5e04b88acd8"
+    },
+    {
+      "doc_id": "security/security-assurance/security-risk/storm-program/critical-systems",
+      "source_path": "content/handbook/security/security-assurance/security-risk/storm-program/critical-systems.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/storm-program/critical-systems/",
+      "title": "Critical System Tiering Methodology",
+      "department": "security",
+      "size_bytes": 9149,
+      "sha256": "aea7f8e85ffd744d134142e9e4af6f9fd9ee64b8dfc5fb60ba4614b67da741ad"
+    },
+    {
+      "doc_id": "security/security-assurance/technical-and-organizational-measures",
+      "source_path": "content/handbook/security/security-assurance/technical-and-organizational-measures.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-assurance/technical-and-organizational-measures/",
+      "title": "Technical and Organizational Security Measures for GitLab Cloud Services",
+      "department": "security",
+      "size_bytes": 4789,
+      "sha256": "58afe2405d774667a2377ca275a1b767a11e9d2c2946535c36c361c6066bc596"
+    },
+    {
+      "doc_id": "security/security-operations/secops-oncall",
+      "source_path": "content/handbook/security/security-operations/secops-oncall.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-operations/secops-oncall/",
+      "title": "Security Operations On-Call Guide",
+      "department": "security",
+      "size_bytes": 10483,
+      "sha256": "43f238890ecc5a9c32d2e9905a659923ad20916783472d2444cbc7a61171ddd7"
+    },
+    {
+      "doc_id": "security/security-operations/trustandsafety/abuse-on-gitlab-com",
+      "source_path": "content/handbook/security/security-operations/trustandsafety/abuse-on-gitlab-com.md",
+      "url": "https://handbook.gitlab.com/handbook/security/security-operations/trustandsafety/abuse-on-gitlab-com/",
+      "title": "Abuse on GitLab.com",
+      "department": "security",
+      "size_bytes": 8980,
+      "sha256": "c53084e79211a26532524631ed7332f37271152acb1f8d2d8d48f705a2eba77e"
+    },
+    {
+      "doc_id": "security/transparency-by-default",
+      "source_path": "content/handbook/security/transparency-by-default.md",
+      "url": "https://handbook.gitlab.com/handbook/security/transparency-by-default/",
+      "title": "Transparency by Default",
+      "department": "security",
+      "size_bytes": 4094,
+      "sha256": "9649f622a459324409755872d02915189141e3e1118a5361a04b7d2458a0817e"
+    },
+    {
+      "doc_id": "tools-and-tips/ai/claude",
+      "source_path": "content/handbook/tools-and-tips/ai/claude.md",
+      "url": "https://handbook.gitlab.com/handbook/tools-and-tips/ai/claude/",
+      "title": "Claude.ai Tips",
+      "department": "it",
+      "size_bytes": 8725,
+      "sha256": "f7fb6c2669943e23f372c745ee3a0e7740f17801ce432565acd95b889947767c"
+    },
+    {
+      "doc_id": "tools-and-tips/ai/gitlab-duo",
+      "source_path": "content/handbook/tools-and-tips/ai/gitlab-duo.md",
+      "url": "https://handbook.gitlab.com/handbook/tools-and-tips/ai/gitlab-duo/",
+      "title": "GitLab Duo Tips",
+      "department": "it",
+      "size_bytes": 12384,
+      "sha256": "2aaa38c609be69fcb978a149e1d5c512b6d5b74ce649f79c9a27c81b1467e234"
+    },
+    {
+      "doc_id": "tools-and-tips/editors-and-ides/jetbrains-ides/code-inspection/why-are-there-noinspection-comments",
+      "source_path": "content/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/code-inspection/why-are-there-noinspection-comments.md",
+      "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/code-inspection/why-are-there-noinspection-comments/",
+      "title": "Why are there noinspection comments",
+      "department": "it",
+      "size_bytes": 6848,
+      "sha256": "1e27d4f7da9632111ccc93e63381cef06abfa201c29832e90ea2bfe03ff61c42"
+    },
+    {
+      "doc_id": "tools-and-tips/editors-and-ides/jetbrains-ides/individual-ides/rubymine",
+      "source_path": "content/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/individual-ides/rubymine.md",
+      "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/individual-ides/rubymine/",
+      "title": "RubyMine",
+      "department": "it",
+      "size_bytes": 5716,
+      "sha256": "e8f09e6e4a78e63f7532ce8e89888cffa1adc257f2870432c1f3c32a4eeb60a8"
+    },
+    {
+      "doc_id": "tools-and-tips/editors-and-ides/visual-studio-code",
+      "source_path": "content/handbook/tools-and-tips/editors-and-ides/visual-studio-code.md",
+      "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/visual-studio-code/",
+      "title": "Visual Studio Code (VS Code)",
+      "department": "it",
+      "size_bytes": 2815,
+      "sha256": "a36eaadc1fb38e54023b9469ecc1e2ac069391b28ec0da6e6894bc41a7f9bbc4"
+    },
+    {
+      "doc_id": "tools-and-tips/onepassword-cli",
+      "source_path": "content/handbook/tools-and-tips/onepassword-cli.md",
+      "url": "https://handbook.gitlab.com/handbook/tools-and-tips/onepassword-cli/",
+      "title": "1Password and Environment Variables",
+      "department": "it",
+      "size_bytes": 2969,
+      "sha256": "7c6a8b8c944551cf4eaeec97dce6c5f7a07387b2e99951f539d5aaf16bfe9d99"
+    },
+    {
+      "doc_id": "tools-and-tips/personal-vpn",
+      "source_path": "content/handbook/tools-and-tips/personal-vpn.md",
+      "url": "https://handbook.gitlab.com/handbook/tools-and-tips/personal-vpn/",
+      "title": "Personal VPN",
+      "department": "it",
+      "size_bytes": 4480,
+      "sha256": "4e0b40b5d8e08e8425b65f576ac3cff5ccdcc5394f2c7b7fd1dd5b8939c6219a"
+    },
+    {
+      "doc_id": "tools-and-tips/slack",
+      "source_path": "content/handbook/tools-and-tips/slack.md",
+      "url": "https://handbook.gitlab.com/handbook/tools-and-tips/slack/",
+      "title": "Slack",
+      "department": "it",
+      "size_bytes": 24580,
+      "sha256": "68dfd92c352225e94efde7c90b20432f4f724c9a068c4dcee5a41148f31b4d57"
+    },
+    {
+      "doc_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium",
+      "source_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/",
+      "title": "GitLab BV (Belgium) Benefits",
+      "department": "hr",
+      "size_bytes": 10224,
+      "sha256": "4c63e11e3a898cad1a5a7e9ee4ef60175a090de06fe86453076f0c2fdcb927db"
+    },
+    {
+      "doc_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands",
+      "source_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/",
+      "title": "GitLab BV (Netherlands) Benefits",
+      "department": "hr",
+      "size_bytes": 20068,
+      "sha256": "9231ec5e2ce58cd9870b9908e58a5ffbc5c55bd07045a10fcef839362c198222"
+    },
+    {
+      "doc_id": "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits",
+      "source_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/",
+      "title": "GitLab Canada Corp",
+      "department": "hr",
+      "size_bytes": 12807,
+      "sha256": "de972762149c9657542ac6ceae14ae8a6d354c7cd7d721856821c08e22231473"
+    },
+    {
+      "doc_id": "total-rewards/benefits/general-and-entity-benefits/france-sas",
+      "source_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/",
+      "title": "GitLab France S.A.S.",
+      "department": "hr",
+      "size_bytes": 16961,
+      "sha256": "c6cfed4522adf0d933a5788c500a34d00ffa9c515ec8a68bbdc941b431e955c4"
+    },
+    {
+      "doc_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-gk",
+      "source_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/",
+      "title": "GitLab GK (Japan) Benefits",
+      "department": "hr",
+      "size_bytes": 8226,
+      "sha256": "3ec22370971dd45a00861347936f52670a6bb3847ddb8dfa74bf2e2114b9963f"
+    },
+    {
+      "doc_id": "total-rewards/benefits/general-and-entity-benefits/global-expansion",
+      "source_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/",
+      "title": "Global Expansion",
+      "department": "hr",
+      "size_bytes": 45435,
+      "sha256": "4c1b3481e5d1487f976c2868ee2db50630410d05162b4320b37106956463a69f"
+    },
+    {
+      "doc_id": "total-rewards/benefits/general-and-entity-benefits/papaya-global-benefits",
+      "source_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/papaya-global-benefits.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/papaya-global-benefits/",
+      "title": "Papaya Global Italy Dirigente",
+      "department": "hr",
+      "size_bytes": 3877,
+      "sha256": "62d0700d79ada3e28d84c0e168d83737e04983953c526bcbfa76d0a5089201f6"
+    },
+    {
+      "doc_id": "total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand",
+      "source_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand/",
+      "title": "GitLab PTY Ltd. Benefits - New Zealand",
+      "department": "hr",
+      "size_bytes": 23679,
+      "sha256": "be31201b40eb09e3e56fff2cfc224a2014919a1683651174ed6f86e337134041"
+    },
+    {
+      "doc_id": "total-rewards/benefits/modern-health",
+      "source_path": "content/handbook/total-rewards/benefits/modern-health.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/modern-health/",
+      "title": "Modern Health",
+      "department": "hr",
+      "size_bytes": 7287,
+      "sha256": "8e9adb42583835d35d2de252eb18c0af7cba5f62535affd3756da1784dade8c2"
+    },
+    {
+      "doc_id": "total-rewards/incentives",
+      "source_path": "content/handbook/total-rewards/incentives.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/incentives/",
+      "title": "Incentives at GitLab",
+      "department": "hr",
+      "size_bytes": 40448,
+      "sha256": "1cbff3128121cff1474ee88a5e575941e59e7e17adc8b7919f41cdf0ceda9ca1"
+    },
+    {
+      "doc_id": "total-rewards/stock-options",
+      "source_path": "content/handbook/total-rewards/stock-options.md",
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/stock-options/",
+      "title": "Equity Compensation",
+      "department": "hr",
+      "size_bytes": 23303,
+      "sha256": "24a75276001ebe9d90afd2e7198104edc970583b35bc2748f4b64d2c2b9843d7"
+    }
+  ]
+}
