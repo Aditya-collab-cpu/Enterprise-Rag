@@ -1,0 +1,19 @@
+# Gitleaks config: all default rules stay on everywhere.
+# One narrow, documented exception for the deliberately FAKE secrets test fixture
+# (docs/12-testing.md, SEC-6 / AC-11). Both conditions must hold:
+#   1. the finding is in one of the three fixture files below, AND
+#   2. the secret itself contains the word FAKE.
+# A real secret pasted into these files would still be caught (it won't contain FAKE).
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "FAKE secrets in the secrets test fixture, its manifest and its generator"
+condition = "AND"
+paths = [
+  '''(^|/)data/fixtures/f10-secrets-variety\.md$''',
+  '''(^|/)data/fixtures/manifest\.json$''',
+  '''(^|/)scripts/make_fixtures\.py$''',
+]
+regexes = ['''FAKE''']

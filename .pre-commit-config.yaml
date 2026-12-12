@@ -22,11 +22,15 @@ repos:
     rev: v6.0.0
     hooks:
       - id: detect-private-key
+        # Deliberately FAKE key: the secrets fixture, its manifest, generator and tests.
+        exclude: ^(data/fixtures/(f10-|manifest\.json)|scripts/make_fixtures\.py|tests/unit/test_fixtures\.py)
       - id: check-added-large-files
         args: [--maxkb=1024]
       - id: check-yaml
       - id: check-toml
       - id: check-merge-conflict
       - id: end-of-file-fixer
+        exclude: ^data/fixtures/  # fixtures are byte-exact generator output
       - id: trailing-whitespace
         args: [--markdown-linebreak-ext=md]
+        exclude: ^data/fixtures/

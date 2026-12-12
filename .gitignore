@@ -34,6 +34,9 @@ data/cache/
 !*.tfvars.example
 crash.log
 
+# --- Personal social-media assets (not part of the project) ---
+linkedin/
+
 # --- OS / editors ---
 .DS_Store
 Thumbs.db

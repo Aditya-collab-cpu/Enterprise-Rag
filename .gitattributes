@@ -5,3 +5,7 @@
 *.sh text eol=lf
 Dockerfile text eol=lf
 *.sql text eol=lf
+
+# Test fixtures must stay byte-exact (zero-width chars, invalid UTF-8, binary, PDFs):
+# no line-ending conversion, ever.
+data/fixtures/** -text

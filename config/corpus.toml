@@ -2,6 +2,11 @@
 # Traces: FR-ING-1 (approved sources only), FR-ING-5 (metadata), FR-ING-7 (content hash).
 # Changing anything here changes the corpus -> re-run eval and record new numbers.
 
+# FR-ING-1 / BR-7 / AC-10: ingestion accepts documents only from these source IDs.
+# Anything else (e.g. "personal-wiki") is rejected and never retrieved.
+[sources]
+approved = ["gitlab-handbook", "fixtures-official"]
+
 [handbook]
 source_id = "gitlab-handbook"
 repo_url = "https://gitlab.com/gitlab-com/content-sites/handbook.git"
